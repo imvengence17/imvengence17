@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="510" height="384" viewBox="0 0 510 384" role="img" aria-labelledby="title description">
   <title id="title">imvengence17's GitHub statistics</title>
-  <desc id="description">16 stars, 43 commits, 54 contributions, current streak 3 days, longest streak 3 days.</desc>
+  <desc id="description">16 stars, 43 commits, 54 contributions, current streak 0 days, longest streak 3 days.</desc>
   <style>
     text { font-family: Arial, Helvetica, sans-serif; }
     .card { fill: #141321; }
@@ -33,12 +33,12 @@
 
   <circle cx="265" cy="267" r="40" fill="none" stroke="#ff2f83" stroke-width="5"/>
   <path d="M265 211 C261 218 258 222 260 228 C262 234 269 234 272 229 C275 224 271 218 265 211 Z" fill="#ff2f83"/>
-  <text x="265" y="278" text-anchor="middle" fill="#ffd43b" font-size="28" font-weight="700">3</text>
+  <text x="265" y="278" text-anchor="middle" fill="#ffd43b" font-size="28" font-weight="700">0</text>
   <text x="265" y="335" text-anchor="middle" fill="#ffd43b" font-size="14" font-weight="700">Current Streak</text>
-  <text class="date" x="265" y="360" text-anchor="middle">Dec 7</text>
+  <text class="date" x="265" y="360" text-anchor="middle">Dec 8</text>
 
   <text class="big" x="430" y="276" text-anchor="middle">3</text>
   <text class="caption" x="430" y="310" text-anchor="middle">Longest Streak</text>
   <text class="date" x="430" y="342" text-anchor="middle">Nov 25 - 27</text>
-  <metadata>Last refreshed: 2026-12-08 17:28 UTC</metadata>
+  <metadata>Last refreshed: 2026-12-09 03:04 UTC</metadata>
 </svg>
